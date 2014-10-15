@@ -3,10 +3,10 @@ Welcome to the Lazy-Newb-Pack-Linux wiki!
 
 ## General Issues
 
-[Common Errors](https://github.com/BeauBouchard/DF-Lazy-Newb-Pack/wiki/Common-Errors)
+[Common Errors](https://github.com/Lazy-Newb-Pack/Lazy-Newb-Pack-Linux/wiki/Common-Errors)
 
 ## Distro Specific Issues
 
-[Debian](https://github.com/BeauBouchard/DF-Lazy-Newb-Pack/wiki/Debian-Issues)
+[Debian](https://github.com/Lazy-Newb-Pack/Lazy-Newb-Pack-Linux/wiki/Debian-Issues)
 
-[Gentoo](https://github.com/BeauBouchard/DF-Lazy-Newb-Pack/wiki/Gentoo-Issues)
+[Gentoo](https://github.com/Lazy-Newb-Pack/Lazy-Newb-Pack-Linux/wiki/Gentoo-Issues)
