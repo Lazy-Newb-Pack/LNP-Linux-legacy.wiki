@@ -38,8 +38,6 @@ Gentoo-based Dependencies
 Building
 --------
 
-::
-
     qmake -qt=4 # Qt 4 on Debian-based
     qmake -qt=5 # Qt 5 on Debian-based
     qmake # Qt 4 on most other distros
@@ -52,8 +50,6 @@ Get a cup of coffee.
 
 After it is done, the DT files you need to manually migrate to the ./pack/LNP/utilities/dwarf_therapist/ folder, the DT files you need will be located at:
 
-::
-
     Dwarf-Therapist/dist/*
     Dwarf-Therapist/share/*
     Dwarf-Therapist/ /DwarfTherapist
@@ -62,3 +58,16 @@ After it is done, the DT files you need to manually migrate to the ./pack/LNP/ut
 The 'share' file has all the memory mappings, assuming DT is uptodate with dwarf fortress there should be a dist/memory_layouts/linux/v040.xx.ini file for your version. If there isn't a file for your version, perhaps splintercell and the other amazing contributors haven't made one yet. You can manually map the memory addresses with DT to make your own, however I won't go into this in this wiki.
 
 After your files are migrated into the utilities folder, 
+
+
+Installing the graphic files 
+------------
+
+You first need to download all the latest maintained graphics files from [fricy's DFgraphics repo](https://github.com/fricy/DFgraphics), this will require using the terminal client as it is one of the only ways to get all the submodules for a git repo. The commands for which are as follows:
+
+    $ git clone git@github.com:Lazy-Newb-Pack/DFgraphics.git
+    $ cd ./DFgraphics
+    $ git submodule init
+    $ git submodule update
+
+Then copy those files into the pack/LNP/graphics/ folder. Each folder in the graphics folder acts as a separate graphics select-able, you can also add files into a pack/LNP/colors folder to change the tile colors. 
