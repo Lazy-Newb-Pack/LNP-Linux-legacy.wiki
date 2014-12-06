@@ -71,3 +71,13 @@ You first need to download all the latest maintained graphics files from [fricy'
     $ git submodule update
 
 Then copy those files into the pack/LNP/graphics/ folder. Each folder in the graphics folder acts as a separate graphics select-able, you can also add files into a pack/LNP/colors folder to change the tile colors. 
+
+Getting the Core Files
+------------
+
+
+
+    $ git clone git@github.com:Lazy-Newb-Pack/LNP-shared-core.git
+    $ cd ./DFgraphics
+    $ git submodule init
+    $ git submodule update
