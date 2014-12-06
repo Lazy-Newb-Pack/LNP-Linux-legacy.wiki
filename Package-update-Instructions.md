@@ -59,6 +59,14 @@ The 'share' file has all the memory mappings, assuming DT is uptodate with dwarf
 
 After your files are migrated into the utilities folder, 
 
+Getting the Core Files
+------------
+
+
+
+    $ git clone git@github.com:Lazy-Newb-Pack/LNP-shared-core.git
+
+The file created "LNP-shared-core" will be the entire contents of the Lazy Newb Pack's, everything but the graphics files.
 
 Installing the graphic files 
 ------------
@@ -72,12 +80,5 @@ You first need to download all the latest maintained graphics files from [fricy'
 
 Then copy those files into the pack/LNP/graphics/ folder. Each folder in the graphics folder acts as a separate graphics select-able, you can also add files into a pack/LNP/colors folder to change the tile colors. 
 
-Getting the Core Files
-------------
 
 
-
-    $ git clone git@github.com:Lazy-Newb-Pack/LNP-shared-core.git
-    $ cd ./DFgraphics
-    $ git submodule init
-    $ git submodule update
