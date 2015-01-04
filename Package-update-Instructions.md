@@ -20,7 +20,6 @@ Building Dwarf Therapist
 Debian-based Dependencies
 ************
 
-::
 
     sudo apt-get install qt4-qmake libqt4-dev # Qt 4
     sudo apt-get install qt5-qmake qtbase5-dev qtbase5-dev-tools qtdeclarative5-dev # Qt 5
@@ -56,12 +55,10 @@ After it is done, the DT files you need to manually migrate to the ./pack/LNP/ut
 
 The 'share' file has all the memory mappings, assuming DT is uptodate with dwarf fortress there should be a dist/memory_layouts/linux/v040.xx.ini file for your version. If there isn't a file for your version, perhaps splintercell and the other amazing contributors haven't made one yet. You can manually map the memory addresses with DT to make your own, however I won't go into this in this wiki.
 
-After your files are migrated into the utilities folder, 
+After your files are migrated into the utilities folder they will be automatically detected by the PyLNP gui and should show up under utilities.
 
 Getting the Core Files
 ------------
-
-
 
     $ git clone git@github.com:Lazy-Newb-Pack/LNP-shared-core.git
 
@@ -79,5 +76,6 @@ You first need to download all the latest maintained graphics files from [fricy'
 
 Then copy those files into the pack/LNP/graphics/ folder. Each folder in the graphics folder acts as a separate graphics select-able, you can also add files into a pack/LNP/colors folder to change the tile colors. 
 
+If additional utilities are updated they can be installed from their various websites. 
 
 
