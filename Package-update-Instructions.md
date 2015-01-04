@@ -28,7 +28,6 @@ Debian-based Dependencies
 Gentoo-based Dependencies
 ************
 
-::
 
     sudo emerge -av qtcore # Qt 4 (Currently only Qt 4 is supported)
 
