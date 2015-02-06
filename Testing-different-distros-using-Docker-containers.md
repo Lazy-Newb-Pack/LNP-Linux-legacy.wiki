@@ -27,7 +27,7 @@ $ docker pull fedora:21
 
 Open up XServer access from the container (and the whole world - **Dangerous!**):
 ```
-$ sudo xhost +          # 
+$ sudo xhost +
 ```
 
 Launch fedora container and run bash inside. Running as privileged container is required on Fedora
