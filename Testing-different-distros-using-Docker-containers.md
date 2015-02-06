@@ -3,9 +3,10 @@ Testing Across multiple distros can be tricky, especially since most of us use o
 
 ## What will we do with docker?
 Assuming docker is available, the steps below explain how to:
-1) Create a Fedora 21/64bit Docker container (I used Fedora as the Host as well, but that's not required).
-2) Install required dependencies inside the container.
-3) Run LNP/df and check that everything works.
+
+1. Create a Fedora 21/64bit Docker container (I used Fedora as the Host as well, but that's not required).
+2. Install required dependencies inside the container.
+3. Run LNP/df and check that everything works.
 
 With minor tweaks, this procedure should work on any distro you have installed.
 Docker images are now readily available for most major distros from the Docker Hub.
