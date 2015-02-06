@@ -1,5 +1,5 @@
 ## Why Docker?
-Testing Across multiple distros can be tricky, especially since most of use only a single distro daily. Docker containers enable developers to quickly setup an isolated testing environment that is (for most purposes) equivalent to installing a different distro, e.g. you can create a Fedora environment on your Debian system, or a Mint environment inside Ubuntu, etc'.
+Testing Across multiple distros can be tricky, especially since most of us use only a single distro regularly. Docker containers enable developers to quickly setup an isolated testing environment that is (for most purposes) equivalent to installing a different distro, e.g. you can create a Fedora environment on your Debian system, or a Mint environment inside Ubuntu, etc'.
 
 ## What will we do with docker?
 Assuming docker is available, the steps below explain how to:
